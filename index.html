@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Her Fairytale🪐</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+:root{
+  --header-dark-purple:#3f1d6b;
+  --header-light-purple:#785fac;
+  --white:#ffffff;
+  --overlay:rgba(255,182,193,0.45);
+}
+
+body{
+  font-family:Georgia, serif;
+  color:var(--white);
+  line-height:1.9;
+  overflow-x:hidden;
+  background:#ffcce0;
+}
+
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.4);
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:14px;
+  z-index:100;
+}
+
+nav button{
+  background:none;
+  border:none;
+  font-size:14px;
+  font-weight:bold;
+  color:var(--white);
+  cursor:pointer;
+}
+
+header{
+  padding:120px 20px 70px;
+  text-align:center;
+}
+
+header h1{
+  font-size:38px;
+  margin-bottom:12px;
+  color:var(--header-dark-purple);
+}
+
+header p{
+  font-size:15px;
+  font-style:italic;
+  color:var(--header-light-purple);
+}
+
+.section{
+  max-width:900px;
+  margin:auto;
+  padding:60px 28px;
+  display:none;
+  min-height:100vh;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.section::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:var(--overlay);
+  z-index:0;
+}
+
+.section.active{display:block;}
+
+.section > *{
+  position:relative;
+  z-index:1;
+}
+
+.chapter-title{
+  font-size:21px;
+  font-weight:bold;
+  margin-bottom:34px;
+}
+
+p{
+  margin-bottom:26px;
+  font-weight:bold;
+  opacity:0;
+  animation:fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(18px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.signature{
+  margin-top:60px;
+  text-align:right;
+  font-style:italic;
+}
+
+.butterfly{
+  position:fixed;
+  width:42px;
+  opacity:0.9;
+  pointer-events:none;
+  animation:fly linear infinite;
+  z-index:200;
+}
+
+@keyframes fly{
+  0%{transform:translateY(100vh) translateX(0);}
+  100%{transform:translateY(-20vh) translateX(400px);}
+}
+
+@media(max-width:600px){
+  header h1{font-size:30px;}
+}
+</style>
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay loop muted>
+  <source src="https://s3.ustatik.com/audio.com.audio/source/61/08/1792327778270861-1792327780312503.mp3?response-content-disposition=attachment%3B%20filename%3D%22Soft.mp3%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=W7IA3NSYSOQIKLY9DEVC%2F20260203%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20260203T093455Z&X-Amz-SignedHeaders=host&X-Amz-Expires=518400&X-Amz-Signature=432b0597baf9984f10942ac33e8017b9396e90d6587d64d16c3988195dc8a9cb"
+          type="audio/mpeg">
+</audio>
+
+<nav>
+  <button onclick="showSection('ch1')">chapter I</button>
+  <button onclick="showSection('ch2')">chapter II</button>
+  <button onclick="showSection('ch3')">chapter III</button>
+</nav>
+
+<header>
+  <h1>Her Fairytale🪐</h1>
+  <p>where peace became her choice</p>
+</header>
+
+<div id="ch1" class="section active" style="background-image:url('https://i.ibb.co/CpHsvsfw/6a4ad34e-79a4-4d75-b3e6-a0e95f08e22c.jpg');">
+<div class="chapter-title">Chapter I — Becoming Butterfly</div>
+<p>I’m Marufa.</p>
+<p>In my imagination, I chose a name for myself—Butterfly.</p>
+<p>Not because I was always light, but because I learned how to survive the dark without losing my softness.</p>
+<p>This is a diary of me versus me.</p>
+<p>Not a battle— a slow, honest conversation between who I was and who I am becoming.</p>
+</div>
+
+<div id="ch2" class="section" style="background-image:url('https://i.ibb.co/GvnsvxX1/29f77e82-7d18-44f6-9977-3c6620ed2cf9.jpg');">
+<div class="chapter-title">Chapter II — The Quiet Strength</div>
+<p>There is a deep, shadowed part of me.</p>
+<p>She has known silence too closely.</p>
+<p>She has swallowed words, carried sadness gracefully, and learned how to cry without making a sound.</p>
+<p>But she never asked the world to rescue her.</p>
+<p>She chose awareness instead of bitterness.</p>
+<p>Growth instead of revenge.</p>
+<p>Calm instead of chaos.</p>
+<p>My sadness exists here— but it is not the main character.</p>
+<p>It is only a chapter.</p>
+</div>
+
+<div id="ch3" class="section" style="background-image:url('https://i.ibb.co/67FPG71F/911e3d68-61df-4590-be0f-b33cfedd0c03.jpg');">
+<div class="chapter-title">Chapter III — Peace Chosen</div>
+<p>I want to be alone— not because I failed to connect, but because I succeeded in choosing peace.</p>
+<p>I am mentally free. Soft, but unbreakable.</p>
+<div class="signature">— Marufa (Butterfly) 🦋</div>
+</div>
+
+<script>
+const music = document.getElementById("bgMusic");
+music.volume = 0.18; // soft fairy-like sound
+
+document.addEventListener("click", () => {
+  music.muted = false;
+  music.play();
+},{ once:true });
+
+function showSection(id){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+
+function butterfly(){
+  const div=document.createElement('div');
+  div.className='butterfly';
+  div.style.left=Math.random()*window.innerWidth+'px';
+  div.style.animationDuration=10+Math.random()*6+'s';
+  div.innerHTML='🦋';
+  document.body.appendChild(div);
+  setTimeout(()=>div.remove(),16000);
+}
+setInterval(butterfly,1300);
+</script>
+
+</body>
+</html>
